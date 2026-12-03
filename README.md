@@ -54,3 +54,7 @@
 - [2026-11-27｜先量測，再封鎖](notes/2026-11-27-measure-before-you-block.md)
 - [2026-11-28｜事實一份，版式多份](notes/2026-11-28-facts-once-format-many.md)
 - [2026-11-29｜先正規化，再開口](notes/2026-11-29-normalize-before-you-speak.md)
+- [2026-11-30｜先定品質，再反推參數](notes/2026-11-30-target-quality-not-guessed-crf.md)
+- [2026-12-01｜先分類，再壓縮；壓了要能還原](notes/2026-12-01-compress-by-type-keep-it-reversible.md)
+- [2026-12-02｜先圈範圍，再談變化](notes/2026-12-02-scope-before-you-diff.md)
+- [2026-12-03｜先分型，再解析；出處跟著文字走](notes/2026-12-03-type-the-document-before-you-parse-it.md)
