@@ -58,3 +58,6 @@
 - [2026-12-01｜先分類，再壓縮；壓了要能還原](notes/2026-12-01-compress-by-type-keep-it-reversible.md)
 - [2026-12-02｜先圈範圍，再談變化](notes/2026-12-02-scope-before-you-diff.md)
 - [2026-12-03｜先分型，再解析；出處跟著文字走](notes/2026-12-03-type-the-document-before-you-parse-it.md)
+- [2026-12-04｜先分清四個證據面，再談一致性](notes/2026-12-04-four-evidence-surfaces-before-consistency.md)
+- [2026-12-05｜把技能當程式碼測](notes/2026-12-05-test-the-skill-like-code.md)
+- [2026-12-06｜停頓先量，再聽](notes/2026-12-06-measure-pauses-before-you-listen.md)
