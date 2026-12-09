@@ -61,3 +61,6 @@
 - [2026-12-04｜先分清四個證據面，再談一致性](notes/2026-12-04-four-evidence-surfaces-before-consistency.md)
 - [2026-12-05｜把技能當程式碼測](notes/2026-12-05-test-the-skill-like-code.md)
 - [2026-12-06｜停頓先量，再聽](notes/2026-12-06-measure-pauses-before-you-listen.md)
+- [2026-12-07｜字幕是一張版面，不是一行字](notes/2026-12-07-subtitle-is-a-layout.md)
+- [2026-12-08｜等輪次，不要等靜默](notes/2026-12-08-wait-for-the-turn-not-the-silence.md)
+- [2026-12-09｜用差異檢查，不要用記憶檢查](notes/2026-12-09-check-by-diff-not-by-memory.md)
