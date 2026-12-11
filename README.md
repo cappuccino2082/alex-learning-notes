@@ -65,3 +65,4 @@
 - [2026-12-08｜等輪次，不要等靜默](notes/2026-12-08-wait-for-the-turn-not-the-silence.md)
 - [2026-12-09｜用差異檢查，不要用記憶檢查](notes/2026-12-09-check-by-diff-not-by-memory.md)
 - [2026-12-10｜第一次執行，就是一次出站稽核](notes/2026-12-10-first-run-is-an-egress-audit.md)
+- [2026-12-11｜重試要帶錯誤，不要原樣重問](notes/2026-12-11-retry-with-the-error-not-the-question.md)
