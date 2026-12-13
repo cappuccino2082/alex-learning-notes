@@ -67,3 +67,4 @@
 - [2026-12-10｜第一次執行，就是一次出站稽核](notes/2026-12-10-first-run-is-an-egress-audit.md)
 - [2026-12-11｜重試要帶錯誤，不要原樣重問](notes/2026-12-11-retry-with-the-error-not-the-question.md)
 - [2026-12-12｜降噪是減法，增強是補造](notes/2026-12-12-denoise-is-subtraction-enhance-is-invention.md)
+- [2026-12-13｜預覽圖的預設，藏起了最該檢查的地方](notes/2026-12-13-preview-defaults-hide-the-ends.md)
