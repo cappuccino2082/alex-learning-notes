@@ -69,3 +69,4 @@
 - [2026-12-12｜降噪是減法，增強是補造](notes/2026-12-12-denoise-is-subtraction-enhance-is-invention.md)
 - [2026-12-13｜預覽圖的預設，藏起了最該檢查的地方](notes/2026-12-13-preview-defaults-hide-the-ends.md)
 - [2026-12-14｜壓縮先吃掉的，是開頭立下的規矩](notes/2026-12-14-compaction-eats-the-constraints-first.md)
+- [2026-12-15｜連結檢查要分兩段跑](notes/2026-12-15-check-links-in-two-passes.md)
