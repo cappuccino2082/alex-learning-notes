@@ -76,3 +76,4 @@
 - [2026-12-19｜The index is part of the delivery](notes/2026-12-19-the-index-is-part-of-the-delivery.md)
 - [2026-12-20｜Three dates, not one](notes/2026-12-20-three-dates-not-one.md)
 - [2026-12-21｜Keep the master, ship the derivative](notes/2026-12-21-keep-the-master-ship-the-derivative.md)
+- [2026-12-22｜A rule list is a supply chain](notes/2026-12-22-a-rule-list-is-a-supply-chain.md)
