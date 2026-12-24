@@ -77,3 +77,5 @@
 - [2026-12-20｜Three dates, not one](notes/2026-12-20-three-dates-not-one.md)
 - [2026-12-21｜Keep the master, ship the derivative](notes/2026-12-21-keep-the-master-ship-the-derivative.md)
 - [2026-12-22｜A rule list is a supply chain](notes/2026-12-22-a-rule-list-is-a-supply-chain.md)
+- [2026-12-23｜Isolation is a boundary list, not a tool name](notes/2026-12-23-isolation-is-a-boundary-list.md)
+- [2026-12-24｜A Watermark Is a Thread, Not a Proof](notes/2026-12-24-a-watermark-is-a-thread-not-a-proof.md)
