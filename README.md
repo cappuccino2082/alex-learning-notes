@@ -79,3 +79,4 @@
 - [2026-12-22｜A rule list is a supply chain](notes/2026-12-22-a-rule-list-is-a-supply-chain.md)
 - [2026-12-23｜Isolation is a boundary list, not a tool name](notes/2026-12-23-isolation-is-a-boundary-list.md)
 - [2026-12-24｜A Watermark Is a Thread, Not a Proof](notes/2026-12-24-a-watermark-is-a-thread-not-a-proof.md)
+- [2026-12-25｜Measure Loudness Before You Move It](notes/2026-12-25-measure-loudness-before-you-move-it.md)
