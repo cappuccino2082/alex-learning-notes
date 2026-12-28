@@ -81,3 +81,4 @@
 - [2026-12-24｜A Watermark Is a Thread, Not a Proof](notes/2026-12-24-a-watermark-is-a-thread-not-a-proof.md)
 - [2026-12-25｜Measure Loudness Before You Move It](notes/2026-12-25-measure-loudness-before-you-move-it.md)
 - [2026-12-27｜A Backup Is a Restore You Have Tested](notes/2026-12-27-a-backup-is-a-restore-you-have-tested.md)
+- [2026-12-28｜先精確量，再談估計：我學到的近重複偵測](notes/2026-12-28-exact-first-estimate-later.md)
