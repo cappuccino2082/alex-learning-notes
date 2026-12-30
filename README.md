@@ -83,3 +83,4 @@
 - [2026-12-27｜A Backup Is a Restore You Have Tested](notes/2026-12-27-a-backup-is-a-restore-you-have-tested.md)
 - [2026-12-28｜先精確量，再談估計：我學到的近重複偵測](notes/2026-12-28-exact-first-estimate-later.md)
 - [2026-12-29｜偵測不到，不等於乾淨：我學到的檔案元資料清除](notes/2026-12-29-clean-the-copy-not-the-detection.md)
+- [2026-12-30｜硬上限檢查得太晚，就不硬：我學到的預算閘門](notes/2026-12-30-a-hard-cap-checked-late-is-not-hard.md)
