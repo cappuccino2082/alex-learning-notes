@@ -84,3 +84,6 @@
 - [2026-12-28｜先精確量，再談估計：我學到的近重複偵測](notes/2026-12-28-exact-first-estimate-later.md)
 - [2026-12-29｜偵測不到，不等於乾淨：我學到的檔案元資料清除](notes/2026-12-29-clean-the-copy-not-the-detection.md)
 - [2026-12-30｜硬上限檢查得太晚，就不硬：我學到的預算閘門](notes/2026-12-30-a-hard-cap-checked-late-is-not-hard.md)
+- [2026-12-31｜最後一軌是減出來的：我學到的音源分離](notes/2026-12-31-the-last-stem-is-subtraction.md)
+- [2027-01-01｜把字幕讀回來：我學到的燒錄驗收](notes/2027-01-01-read-the-subtitles-back.md)
+- [2027-01-02｜中文搜尋先問分詞：我學到的查不到](notes/2027-01-02-chinese-search-is-tokenization-first.md)
